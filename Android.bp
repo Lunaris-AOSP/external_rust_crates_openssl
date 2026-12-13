@@ -57,6 +57,7 @@ rust_library {
         "//packages/modules/Virtualization/tests/authfs",
         "//system/authgraph/boringssl",
         "//system/keymint/boringssl",
+        "//system/security/keystore2",
         "//system/security/keystore2/tests",
         "//system/security/keystore2/tests/keystore-engine",
         "//system/software_defined_vehicle/core_services/crypto_rpc",
